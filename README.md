@@ -6,7 +6,8 @@
   <a href="https://wol20670.github.io/">포트폴리오</a> &nbsp;·&nbsp; <a href="https://wol20670.github.io/my-blog/">기술 블로그</a>
 </h3>
 
-안녕하세요, 백엔드 주니어 개발자 **원병찬**입니다.
+안녕하세요, 백엔드 주니어 개발자 **원병찬**입니다.<br>
+Hi, I'm **Won Byeongchan**, a junior backend developer.
 
 ### Projects
 
