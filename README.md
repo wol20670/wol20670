@@ -40,14 +40,14 @@ Hi, I'm **Won Byeongchan**, a junior backend developer.
   </tr>
 </table>
 
-### Tech
+<h3 align="center">Tech Stack</h3>
 
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-java-night.svg"><img src="assets/logo-java.svg" alt="Java" title="Java" height="32"></picture>&nbsp;&nbsp;
-  <img src="assets/logo-spring-boot.svg" alt="Spring Boot" title="Spring Boot" height="32">&nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-mysql-night.svg"><img src="assets/logo-mysql.svg" alt="MySQL" title="MySQL" height="32"></picture>&nbsp;&nbsp;
-  <img src="assets/logo-react.svg" alt="React" title="React" height="32">&nbsp;&nbsp;
-  <img src="assets/logo-typescript.svg" alt="TypeScript" title="TypeScript" height="32">&nbsp;&nbsp;
-  <img src="assets/logo-python.svg" alt="Python" title="Python" height="32">&nbsp;&nbsp;
-  <img src="assets/logo-fastapi.svg" alt="FastAPI" title="FastAPI" height="32">
+<p align="center">
+  <a href="https://github.com/openjdk/jdk"><img src="assets/tech-java.webp" alt="Java" title="Java 저장소" height="32"></a>
+  <a href="https://github.com/spring-projects/spring-boot"><img src="assets/tech-springboot.webp" alt="Spring Boot" title="Spring Boot 저장소" height="32"></a>
+  <a href="https://github.com/mysql/mysql-server"><img src="assets/tech-mysql.webp" alt="MySQL" title="MySQL 저장소" height="32"></a>
+  <a href="https://github.com/react/react"><img src="assets/tech-react.webp" alt="React" title="React 저장소" height="32"></a>
+  <a href="https://github.com/microsoft/TypeScript"><img src="assets/tech-typescript.webp" alt="TypeScript" title="TypeScript 저장소" height="32"></a>
+  <a href="https://github.com/python/cpython"><img src="assets/tech-python.webp" alt="Python" title="Python 저장소" height="32"></a>
+  <a href="https://github.com/fastapi/fastapi"><img src="assets/tech-fastapi.webp" alt="FastAPI" title="FastAPI 저장소" height="32"></a>
 </p>
