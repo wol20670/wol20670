@@ -14,33 +14,13 @@ Hi, I'm **Won Byeongchan**, a junior backend developer.
 
 ### Projects
 
-<table>
-  <tr>
-    <td align="center" width="200"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spot-gravit-night.webp"><img src="assets/spot-gravit-day.webp" alt="" width="96"></picture></td>
-    <td width="470"><a href="https://wol20670.github.io/#gravit"><b>GRAVIT</b></a><br>3D 팀 프로젝트 학습 서비스<br><sub>기획 · 백엔드 · 통합 검증</sub></td>
-    <td align="center" width="170"><a href="https://github.com/SamdoRyu/GRAVIT" title="GRAVIT 코드 보기"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-code-night.svg"><img src="assets/btn-code-day.svg" alt="GRAVIT 코드" width="52"></picture></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="200"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spot-keepsy-night.webp"><img src="assets/spot-keepsy-day.webp" alt="" width="96"></picture></td>
-    <td width="470"><a href="https://wol20670.github.io/#keepsy"><b>Keepsy</b></a><br>뷰티샵 고객 관리 CRM<br><sub>백엔드 · 재방문 예측 · 결제</sub></td>
-    <td align="center" width="170"><a href="https://github.com/tuktak-lab/Keepsy" title="Keepsy 코드 보기"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-code-night.svg"><img src="assets/btn-code-day.svg" alt="Keepsy 코드" width="52"></picture></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="200"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spot-novel-agent-night.webp"><img src="assets/spot-novel-agent-day.webp" alt="" width="96"></picture></td>
-    <td width="470"><a href="https://wol20670.github.io/#novel-agent"><b>Novel-Agent</b></a><br>비주얼노벨 제작 도구<br><sub>기획 · 설계 · 검증</sub></td>
-    <td align="center" width="170"><a href="https://github.com/wol20670/Novel-Agent" title="Novel-Agent 코드 보기"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-code-night.svg"><img src="assets/btn-code-day.svg" alt="Novel-Agent 코드" width="52"></picture></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="200"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spot-new-academy-night.webp"><img src="assets/spot-new-academy-day.webp" alt="" width="96"></picture></td>
-    <td width="470"><a href="https://wol20670.github.io/#new-academy"><b>New-Academy</b></a><br>학생 성적 관리 플랫폼<br><sub>개인 개발 · 배포 · 운영</sub></td>
-    <td align="center" width="170"><a href="https://wol20670.github.io/#new-academy" title="비공개 저장소 · 포트폴리오에서 보기"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-private-night.svg"><img src="assets/btn-private-day.svg" alt="비공개 저장소, 포트폴리오에서 보기" width="52"></picture></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="200"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/spot-fds-agent-night.webp"><img src="assets/spot-fds-agent-day.webp" alt="" width="96"></picture></td>
-    <td width="470"><a href="https://wol20670.github.io/#fds-agent"><b>Fintech FDS-Agent</b></a><br>이상 거래 탐지 시스템<br><sub>모델 학습 · API · 검증</sub></td>
-    <td align="center" width="170"><a href="https://github.com/wol20670/Fintech-FDS-Agent" title="Fintech FDS-Agent 코드 보기"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-code-night.svg"><img src="assets/btn-code-day.svg" alt="Fintech FDS-Agent 코드" width="52"></picture></a></td>
-  </tr>
-</table>
+<p>
+<a href="https://wol20670.github.io/#gravit"><picture><source media="(min-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/row-gravit-pc-night.webp"><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/row-gravit-m-night.webp"><source media="(max-width: 767px)" srcset="assets/row-gravit-m-day.webp"><img align="top" width="88%" src="assets/row-gravit-pc-day.webp" alt="GRAVIT: 3D 팀 프로젝트 학습 서비스 (기획 · 백엔드 · 통합 검증)"></picture></a><a href="https://github.com/SamdoRyu/GRAVIT"><picture><source media="(min-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/row-code-first-pc-night.svg"><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/row-code-first-m-night.svg"><source media="(max-width: 767px)" srcset="assets/row-code-first-m-day.svg"><img align="top" width="12%" src="assets/row-code-first-pc-day.svg" alt="GRAVIT 코드"></picture></a>
+<a href="https://wol20670.github.io/#keepsy"><picture><source media="(min-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/row-keepsy-pc-night.webp"><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/row-keepsy-m-night.webp"><source media="(max-width: 767px)" srcset="assets/row-keepsy-m-day.webp"><img align="top" width="88%" src="assets/row-keepsy-pc-day.webp" alt="Keepsy: 뷰티샵 고객 관리 CRM (백엔드 · 재방문 예측 · 결제)"></picture></a><a href="https://github.com/tuktak-lab/Keepsy"><picture><source media="(min-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/row-code-pc-night.svg"><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/row-code-m-night.svg"><source media="(max-width: 767px)" srcset="assets/row-code-m-day.svg"><img align="top" width="12%" src="assets/row-code-pc-day.svg" alt="Keepsy 코드"></picture></a>
+<a href="https://wol20670.github.io/#novel-agent"><picture><source media="(min-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/row-novel-agent-pc-night.webp"><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/row-novel-agent-m-night.webp"><source media="(max-width: 767px)" srcset="assets/row-novel-agent-m-day.webp"><img align="top" width="88%" src="assets/row-novel-agent-pc-day.webp" alt="Novel-Agent: 비주얼노벨 제작 도구 (기획 · 설계 · 검증)"></picture></a><a href="https://github.com/wol20670/Novel-Agent"><picture><source media="(min-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/row-code-pc-night.svg"><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/row-code-m-night.svg"><source media="(max-width: 767px)" srcset="assets/row-code-m-day.svg"><img align="top" width="12%" src="assets/row-code-pc-day.svg" alt="Novel-Agent 코드"></picture></a>
+<a href="https://wol20670.github.io/#new-academy"><picture><source media="(min-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/row-new-academy-pc-night.webp"><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/row-new-academy-m-night.webp"><source media="(max-width: 767px)" srcset="assets/row-new-academy-m-day.webp"><img align="top" width="88%" src="assets/row-new-academy-pc-day.webp" alt="New-Academy: 학생 성적 관리 플랫폼 (개인 개발 · 배포 · 운영)"></picture></a><a href="https://wol20670.github.io/#new-academy"><picture><source media="(min-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/row-private-pc-night.svg"><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/row-private-m-night.svg"><source media="(max-width: 767px)" srcset="assets/row-private-m-day.svg"><img align="top" width="12%" src="assets/row-private-pc-day.svg" alt="비공개 저장소, 포트폴리오에서 보기"></picture></a>
+<a href="https://wol20670.github.io/#fds-agent"><picture><source media="(min-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/row-fds-agent-pc-night.webp"><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/row-fds-agent-m-night.webp"><source media="(max-width: 767px)" srcset="assets/row-fds-agent-m-day.webp"><img align="top" width="88%" src="assets/row-fds-agent-pc-day.webp" alt="Fintech FDS-Agent: 이상 거래 탐지 시스템 (모델 학습 · API · 검증)"></picture></a><a href="https://github.com/wol20670/Fintech-FDS-Agent"><picture><source media="(min-width: 768px) and (prefers-color-scheme: dark)" srcset="assets/row-code-pc-night.svg"><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/row-code-m-night.svg"><source media="(max-width: 767px)" srcset="assets/row-code-m-day.svg"><img align="top" width="12%" src="assets/row-code-pc-day.svg" alt="Fintech FDS-Agent 코드"></picture></a>
+</p>
 
 <h3 align="center">Tech Stack</h3>
 
