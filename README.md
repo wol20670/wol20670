@@ -1,6 +1,8 @@
+<p>
 <a href="https://wol20670.github.io/">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-night.webp"><img src="assets/banner-day.webp" alt="고양이와 시바견이 있는 방. Won Byeongchan, 백엔드 개발자, Java · Spring" width="100%"></picture>
 </a>
+</p>
 
 <p align="center">
   <a href="https://wol20670.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-night.webp"><img src="assets/btn-portfolio-day.webp" alt="Portfolio" height="44"></picture></a>&nbsp;
