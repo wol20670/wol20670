@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://wol20670.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-night.webp"><img src="assets/btn-portfolio-day.webp" alt="Portfolio" height="44"></picture></a>&nbsp;
-  <a href="https://wol20670.github.io/my-blog/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-blog-night.webp"><img src="assets/btn-blog-day.webp" alt="Tech Blog" height="44"></picture></a>
+  <a href="https://wol20670.github.io/my-blog/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-blog-night.webp"><img src="assets/btn-blog-day.webp" alt="Blog" height="44"></picture></a>
 </p>
 
 안녕하세요, 백엔드 주니어 개발자 **원병찬**입니다.<br>
